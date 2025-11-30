@@ -1,0 +1,23 @@
+{
+  "name": "ultrathink-api-platform",
+  "version": "1.0.0",
+  "description": "UltraThink AI API中转平台",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "seed": "cd database && node seed.js",
+    "dev": "npm run backend",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test"
+  },
+  "keywords": [
+    "api",
+    "ai",
+    "proxy",
+    "openai",
+    "gemini",
+    "bedrock"
+  ],
+  "author": "UltraThink Team",
+  "license": "MIT"
+}
